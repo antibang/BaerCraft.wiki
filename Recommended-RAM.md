@@ -7,12 +7,12 @@
 
 #### If you want to use shaders:
 
-- Download OptiFine.
+- Download [OptiFine](https://optifine.net/downloads).
 - Have a minimum amount of 7GB-8GB of RAM allocated. Best to use 9GB-12GB depending on the shader pack and other graphics settings (and other hardware).
 
 #### If you just want to boost your FPS:
 
-- Download Magnesium and Magnesium Extras.
+- Download [Magnesium](https://www.curseforge.com/minecraft/mc-mods/sodium-reforged) and [Magnesium Extras](https://www.curseforge.com/minecraft/mc-mods/magnesium-extras).
 - Optimize your settings.
 - Shaders are not compatible with Magnesium at this time.
 
