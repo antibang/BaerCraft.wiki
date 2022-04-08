@@ -19,3 +19,5 @@ My warnings if you use the mods I mentioned: for an unknown reason, Starlight (m
 **Also, please add the RoadRunner folder to your configs folder I included because it disables some mixins that can, but not always, cause your world to deadlock unless disabled.**
 
 All that being said, I also **do not recommend** using TerraForged on a server with my modpack, unless you have really good hardware and plenty of RAM to spare. Even then, you will still notice a major difference in chunk loading times and overall TPS.
+
+[Download presets & information](https://www.dropbox.com/sh/9nerb16l5y6qacu/AAB4HSpwKD9z2Py6yS-KlbJoa?dl=0)
