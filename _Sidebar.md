@@ -2,6 +2,7 @@
 > [Recommended RAM](https://github.com/antibang/BaerCraft/wiki/Recommended-RAM)
 ## Additions
 > [TerraForged Presets & Guide](https://github.com/antibang/BaerCraft/wiki/TerraForged-Presets-&-Guide)
+> [BaerCraft - Default Preset](https://github.com/antibang/BaerCraft/wiki/%5BPreset%5D-BaerCraft-Default-Description-&-Photos)
 ## Discord
 > [Here!!](https://discord.gg/CKbbFyzrd9)
 ## CurseForge
