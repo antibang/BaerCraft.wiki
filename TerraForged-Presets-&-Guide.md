@@ -1,6 +1,6 @@
 # TerraForged Guide
 
-### Download TerraForged-1.16.5-0.2.16-BETA-2
+### [Download TerraForged-1.16.5-0.2.16-BETA-2](https://www.curseforge.com/minecraft/mc-mods/terraforged/files/3460560)
 
 You *cannot* use previous versions of TerraForged because the presets **WILL NOT** work properly if so. This is an ALPHA version, so **by default will not see this version on the website and in the CurseForge app.** If you're on the website, you need to go to ALL files, and if you're on the app, you will need to go to the versions tab and install the one I mentioned.
 
