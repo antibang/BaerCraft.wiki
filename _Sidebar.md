@@ -1,6 +1,6 @@
 ## Performance
 > [Recommended RAM](https://github.com/antibang/BaerCraft/wiki/Recommended-RAM)
-## Additions
+## TerraForged
 > [TerraForged Presets & Guide](https://github.com/antibang/BaerCraft/wiki/TerraForged-Presets-&-Guide)
 
 > [BaerCraft - Default Preset Description & Photos](https://github.com/antibang/BaerCraft/wiki/%5BPreset%5D-BaerCraft-Default-Description-&-Photos)
