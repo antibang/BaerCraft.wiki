@@ -1,5 +1,6 @@
 ## Performance
 > [Recommended RAM](https://github.com/antibang/BaerCraft/wiki/Recommended-RAM)
+> [Better Performance Settings](https://github.com/antibang/BaerCraft/wiki/Better-Performance-Settings)
 
 > [CurseForge & Performance](https://github.com/antibang/BaerCraft/wiki/CurseForge-&-Performance)
 ## TerraForged
