@@ -14,6 +14,8 @@ You can adjust the settings like the maximum FPS limit, and a few other things, 
 
 The render regions option can be found here: `Video Settings -> Performance... -> Render Regions`
 
+### Downloads:
+
 [options.txt](https://github.com/antibang/BaerCraft/files/8969374/options.txt)
 
 [optionsof.txt](https://github.com/antibang/BaerCraft/files/8969376/optionsof.txt)
