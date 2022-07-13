@@ -14,6 +14,8 @@ You can adjust the settings like the maximum FPS limit, and a few other things, 
 
 The render regions option can be found here: `Video Settings -> Performance... -> Render Regions`
 
+The option 
+
 ### Downloads:
 
 **This is the optimized Minecraft options file -** [options.txt](https://github.com/antibang/BaerCraft/files/9100601/options.txt)
