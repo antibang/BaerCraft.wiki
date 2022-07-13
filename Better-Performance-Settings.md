@@ -16,7 +16,6 @@ The render regions option can be found here: `Video Settings -> Performance... -
 
 ### Downloads:
 
-[options.txt](https://github.com/antibang/BaerCraft/files/8969374/options.txt)
+This is the optimized Minecraft options file - [options.txt](https://github.com/antibang/BaerCraft/files/9100601/options.txt)
 
-[optionsof.txt](https://github.com/antibang/BaerCraft/files/8969376/optionsof.txt)
-
+This is OptiFine's options file. This is is the most important! - [optionsof.txt](https://github.com/antibang/BaerCraft/files/9100602/optionsof.txt)
