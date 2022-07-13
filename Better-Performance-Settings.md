@@ -14,7 +14,9 @@ You can adjust the settings like the maximum FPS limit, and a few other things, 
 
 The render regions option can be found here: `Video Settings -> Performance... -> Render Regions`
 
-The option 
+The smooth FPS option from OptiFine can actually cause your frames to become worse. I suggest turning this option to `true` for a few minutes to see how your FPS is, then changing it back to `false`. Run that for a few minutes as well, then compare the results. I actually gained 20+ frames from turning this option to `false`, and noticed a bit less sudden frame drops and stutters.
+
+The option smooth FPS option can be found here `Video Settings -> Performance... -> Smooth FPS`
 
 ### Downloads:
 
