@@ -1,4 +1,4 @@
-## These settings should help your game run smoother if you're experiencing troubles with low FPS or lag. If these do not help, either you do not have enough RAM allocated or your hardware is just not strong enough to run BaerCraft.
+## These settings should help your game run smoother if you're experiencing troubles with low FPS or lag. These should also help with people who are having some trouble just loading into the pack. If these do not help, either you do not have enough RAM allocated or your hardware is just not strong enough to run BaerCraft. *_see disclaimer at the bottom_
 
 BaerCraft does not take all that many resources to run (when comparing to other modpacks), but sometimes certain PCs will need a little extra love to get things running and playable.
 
@@ -27,3 +27,5 @@ The option smooth FPS option can be found here `Video Settings -> Performance...
 **This is the optimized Minecraft options file -** [options.txt](https://github.com/antibang/BaerCraft/files/9100601/options.txt)
 
 **This is OptiFine's options file. This is the most important -** [optionsof.txt](https://github.com/antibang/BaerCraft/files/9100602/optionsof.txt)
+
+###### *You are fully responsible for any wear and tear on your PC components (though, you would have to really mess something up for this to happen with only the Minecraft and OptiFine options files, so don't worry). These settings I included will not harm your PC, however please monitor your computer's processes, memory, GPU, and temperatures if your game is acting strange.
