@@ -32,7 +32,7 @@ This is OptiFine's options file. This is the most important - [optionsof.txt](ht
 
 ### JVM Arguments & Aikars Recommended Flags:
 
-I've hear that Java arguments affect servers the most, blah blah blah or whatever, *however* from my experience and research, it can benefit the client just as much as well. These are the most known JVM arguments for Minecraft, and I think this can help people run my modpack, *especially* if you're running BaerCraft on CurseForge or any other third-party launcher.
+I've heard that Java arguments affect servers the most, blah blah blah or whatever, *however* from my experience and research, it can benefit the client just as much as well. These are the most known JVM arguments for Minecraft, and I think this can help people run my modpack, *especially* if you're running BaerCraft on CurseForge or any other third-party launcher.
 
 `-XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:G1ReservePercent=20 -XX:+DisableExplicitGC -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1MixedGCLiveThresholdPercent=90 -XX:+AlwaysPreTouch -XX:+ParallelRefProcEnabled -XX:G1HeapRegionSize=8M -XX:+UseG1GC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -Dusing.aikars.flags=true -Daikars.new.flags=true -XX:+PerfDisableSharedMem`
 
