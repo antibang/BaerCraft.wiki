@@ -6,7 +6,7 @@ You *cannot* use previous versions of TerraForged because the presets **WILL NOT
 
 ### Including the correct files & folders
 
-Another important thing to keep in mind with these presets, it is extremely important that you use the entire "terraforged" folder I provided, and not just the presets, however, you may do as you please. If you don't, the biome weights will be completetly unbalanced. If you know what you are doing, you may change the "biome_weights.conf" file yourself if you do not like something.
+Another important thing to keep in mind with these presets, it is extremely important that you use the entire "terraforged" folder I provided, and not just the presets, however, you may do as you please. If you don't, the biome weights will be completetly unbalanced. If you know what you are doing, you may change the `biome_weights.conf` file yourself if you do not like something.
 
 **Beware** that for some reason TerraForged likes to favor any biome that is a "clearing" type biome. For example: seasonal deciduous clearings from BYG.
 
