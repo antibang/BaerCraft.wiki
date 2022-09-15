@@ -4,6 +4,8 @@
 > [Better Performance Settings](https://github.com/antibang/BaerCraft/wiki/Better-Performance-Settings)
 
 > [CurseForge & Performance](https://github.com/antibang/BaerCraft/wiki/CurseForge-&-Performance)
+##Resources and Useful Things
+
 ## TerraForged
 > [TerraForged Presets & Guide](https://github.com/antibang/BaerCraft/wiki/TerraForged-Presets-&-Guide)
 
