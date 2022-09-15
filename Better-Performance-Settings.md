@@ -41,4 +41,4 @@ This should not harm your PC/server, but just to be sure, you may need to tweak 
 **Here's a link explaining the arguments and a few other JVM related things -** https://aikar.co/mcflags.html
 
 
-###### *You are fully responsible for any wear and tear on your PC components (though, you would have to really mess something up for this to happen with only the Minecraft and OptiFine options files, so don't worry). These settings I included will not harm your PC, however please monitor your computer's processes, memory, GPU, and temperatures if your game is acting strange.
+###### *You are fully responsible for any wear and tear on your PC components (though, you would have to really mess something up for this to happen with only the Minecraft and OptiFine options files, so don't worry). These settings I included will not harm your PC, however please monitor your computer's processes, memory, GPU, and temperatures while you're testing any type of settings.
