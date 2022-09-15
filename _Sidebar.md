@@ -5,7 +5,7 @@
 
 > [CurseForge & Performance](https://github.com/antibang/BaerCraft/wiki/CurseForge-&-Performance)
 
-##Resources and Useful Things
+## Resources and Useful Things
 
 ## TerraForged
 > [TerraForged Presets & Guide](https://github.com/antibang/BaerCraft/wiki/TerraForged-Presets-&-Guide)
