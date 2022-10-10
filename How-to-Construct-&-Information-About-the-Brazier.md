@@ -32,7 +32,7 @@ The brazier structure requires the brazier block, trilium blocks, alternatively 
 
 ![2022-10-10_09 18 02](https://user-images.githubusercontent.com/79492924/194904915-4e849bb9-5e88-4f2a-9676-44974df4fc7a.png)
 
-#### Like this screenshot, if you increase the height of the structure using the same blocks, each level will increase the protection range by 16 blocks:
+#### Like this screenshot, if you increase the height of the structure using the same blocks, each level will increase the protection range by 16 blocks. This image shows 5 levels of the structure:
 
 ![2022-10-10_09 19 29](https://user-images.githubusercontent.com/79492924/194905157-73cedceb-73a7-4027-9a39-73a94d2bb03e.png)
 
