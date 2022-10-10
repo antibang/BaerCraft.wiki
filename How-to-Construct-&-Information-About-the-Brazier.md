@@ -2,7 +2,7 @@
 
 #### **Please understand that the materials needed to create the brazier AND the range of the base and per level is subject to CHANGE. They may not stay as they are now as I am still trying to balance everything as I see fit. I will notify people if it does happen to change.**
 
-**A thing to note:** This DOES NOT prevent hostile mobs from entering the range of which hostile mobs are prevented. New mobs will not spawn inside of the range, but they can indeed pass the range of the brazier if spawned outside of it.
+###### **A thing to note:** This DOES NOT prevent hostile mobs from entering the range of which hostile mobs are prevented. New mobs will not spawn inside of the range, but they can indeed pass the range of the brazier if spawned outside of it.
 
 ###### By the way, when I am referring to "mobs" throughout this page, I am only referring to HOSTILE MOBS. Passive and neutral mobs will still spawn.
 
