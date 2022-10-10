@@ -1,4 +1,9 @@
+## BaerCraft Guide
+
+> [How to Construct & Information About the Brazier](https://github.com/antibang/BaerCraft/wiki/How-to-Construct-&-Information-About-the-Brazier)
+
 ## Performance
+
 > [Recommended RAM](https://github.com/antibang/BaerCraft/wiki/Recommended-RAM)
 
 > [Better Performance Settings](https://github.com/antibang/BaerCraft/wiki/Better-Performance-Settings)
@@ -12,7 +17,11 @@
 > [TerraForged Presets & Guide](https://github.com/antibang/BaerCraft/wiki/TerraForged-Presets-&-Guide)
 
 > [BaerCraft - Default Preset Description & Photos](https://github.com/antibang/BaerCraft/wiki/%5BPreset%5D-BaerCraft-Default-Description-&-Photos)
+
+## CurseForge
+> [BaerCraft](https://www.curseforge.com/minecraft/modpacks/baercraft)
+
+> [Co-Developer - Trash Panda Craft](https://www.curseforge.com/minecraft/modpacks/trash-panda-craft)
+
 ## Discord
 > [Here!!](https://discord.gg/CKbbFyzrd9)
-## CurseForge
-> [Here!!](https://www.curseforge.com/minecraft/modpacks/baercraft)
