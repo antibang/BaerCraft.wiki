@@ -20,7 +20,7 @@ A *very* helpful item, called a living torch, can show you the border of which y
 
 ### **What materials does the structure need? -**
 
-The brazier structure requires trilium blocks, alternatively nether gobber blocks, and gilded blackstone.
+The brazier structure requires the brazier block, trilium blocks, alternatively nether gobber blocks, and gilded blackstone.
 
 ### **Visualization of the multiblock structure -**
 
