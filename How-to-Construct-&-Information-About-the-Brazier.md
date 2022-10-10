@@ -14,7 +14,7 @@ Braziers are extremely useful and are an alternative to the powered lanterns for
 
 However, each level that you add, it will increase the range by 16 blocks. May not sound like a lot or it doesn’t appear worth it, but it is significantly easier and does not consume energy like a powered lantern does. The maximum height currently is 10 levels, so you are able to get up to 208 blocks worth of protection against hostile mobs.
 
-A *very* helpful item, called a soul torch, can show you the border of which your range is protecting you. It might be confusing because you need to walk to the wall of the range and eventually you will come across a wall of flames that indicate the end of your protection against hostile mobs.
+A *very* helpful item, called a living torch, can show you the border of which your range is protecting you. It might be confusing because you need to walk to the wall of the range and eventually you will come across a wall of flames that indicate the end of your protection against hostile mobs.
 
 ---
 
