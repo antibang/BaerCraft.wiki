@@ -10,9 +10,9 @@
 
 ## About the brazier:
 
-Braziers are extremely useful and are an alternative to the powered lanterns for players lacking in the tech-department. A complete brazier multiblock structure with 1 level (the base) will prevent hostile mobs up to 48 blocks, unlike a powered lantern which only prevents up to 32.
+Braziers are extremely useful and are an alternative to the powered lanterns for players lacking in the tech-department. A complete brazier multiblock structure with 1 level (the base) will prevent hostile mobs up to 64 blocks, unlike a powered lantern which only prevents up to 32.
 
-However, each level that you add, it will increase the range by 16 blocks. May not sound like a lot or it doesn’t appear worth it, but it is significantly easier and does not consume energy like a powered lantern does. The maximum height currently is 10 levels, so you are able to get up to 208 blocks worth of protection against hostile mobs.
+However, each level that you add, it will increase the range by 24 blocks. May not sound like a lot or it doesn’t appear worth it, but it is significantly easier and does not consume energy like a powered lantern does. The maximum height currently is 6 levels, so you are able to get up to 208 blocks worth of protection against hostile mobs.
 
 You will need a living flame to craft the brazier block itself. The living flame is not craftable, however, it is found in the Thornborn Towers, Foundries, Nether Cities, and is also dropped by the Hirschgeist mini-boss. While found rarely in the structures, the living flame is dropped every time you kill the Hirschgeist mini-boss.
 
@@ -22,7 +22,7 @@ A *very* helpful item, called a living torch, can show you the border of which y
 
 ### **What materials does the structure need? -**
 
-The brazier structure requires the brazier block, trilium blocks, alternatively nether gobber blocks, and gilded blackstone.
+The brazier structure requires the brazier block. However, the structure can be made out of gemium, trilium, quadrilium, gobber, nether gobber, and end gobber blocks. You can construct it using one type of block or a mixture of all of them! As long as it contains any of the listed blocks.
 
 ### **Visualization of the multiblock structure -**
 
