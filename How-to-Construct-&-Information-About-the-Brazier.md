@@ -28,16 +28,21 @@ The brazier structure requires the brazier block. However, the structure can be 
 
 #### Here, you can see what the base of the brazier structure looks like:
 
-![2022-10-10_09 17 51](https://user-images.githubusercontent.com/79492924/194904677-2c5980f6-d647-4f3b-ad7e-7b6e6f131875.png)
+![2022-10-19_06 09 23](https://user-images.githubusercontent.com/79492924/196677191-83b966ff-51d1-4f7c-ab3c-4dd833f5f135.png)
 
 #### As shown in this screenshot, after constructing the base, you must place the brazier block in the middle to activate it. This will give you a base range of 64 blocks:
 
-![2022-10-10_09 18 02](https://user-images.githubusercontent.com/79492924/194904915-4e849bb9-5e88-4f2a-9676-44974df4fc7a.png)
+![2022-10-19_06 09 31](https://user-images.githubusercontent.com/79492924/196677269-89336bad-4747-4779-8b4c-e14e75731a63.png)
+
+#### You can construct the base with any combination of the blocks I listed before like this:
+
+![2022-10-19_06 10 58](https://user-images.githubusercontent.com/79492924/196677523-8c18fc67-c30c-41ea-b281-633fdd52274b.png)
+
 
 #### Like this screenshot, if you increase the height of the structure, each level will increase the protection range by 24 blocks. This image shows 5 levels of the structure:
 
-![2022-10-10_09 19 29](https://user-images.githubusercontent.com/79492924/194905157-73cedceb-73a7-4027-9a39-73a94d2bb03e.png)
+![2022-10-19_06 12 05](https://user-images.githubusercontent.com/79492924/196677582-271676fb-67ef-4d58-84e0-c6da0b9c67cf.png)
 
+#### Here's an example of the mixture of blocks the structure can be made out of:
 
-
-
+![2022-10-19_06 12 13](https://user-images.githubusercontent.com/79492924/196677756-12d80d56-69ef-4d3c-b2eb-d2e5acd7ef9a.png)
