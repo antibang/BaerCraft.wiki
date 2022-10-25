@@ -8,7 +8,7 @@
 
 ---
 
-## About the brazier (this information will apply in the 0.8.3.6 update and will not work in previous versions):
+## About the brazier:
 
 Braziers are extremely useful and are an alternative to the powered lanterns for players lacking in the tech-department. A complete brazier multiblock structure with 1 level (the base) will prevent hostile mobs up to 64 blocks, unlike a powered lantern which only prevents up to 32.
 
