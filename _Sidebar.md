@@ -13,6 +13,8 @@
 ## Resources and Useful Things
 > [Useful Resources](https://github.com/antibang/BaerCraft/wiki/Resources-and-Useful-Things)
 
+> [Resource Packs Perfect for BaerCraft](https://github.com/antibang/BaerCraft/wiki/Resource-Packs-Perfect-for-BaerCraft)
+
 ## TerraForged
 > [TerraForged Presets & Guide](https://github.com/antibang/BaerCraft/wiki/TerraForged-Presets-&-Guide)
 
