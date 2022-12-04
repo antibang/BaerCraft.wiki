@@ -15,7 +15,7 @@
 
 > [Resource Packs Perfect for BaerCraft](https://github.com/antibang/BaerCraft/wiki/Resource-Packs-Perfect-for-BaerCraft)
 
-## TerraForged
+## TerraForged (section outdated & will be updated soon)
 > [TerraForged Presets & Guide](https://github.com/antibang/BaerCraft/wiki/TerraForged-Presets-&-Guide)
 
 > [BaerCraft - Default Preset Description & Photos](https://github.com/antibang/BaerCraft/wiki/%5BPreset%5D-BaerCraft-Default-Description-&-Photos)
