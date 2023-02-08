@@ -2,7 +2,7 @@
 
 Before I continue, I must state at the end of the day, overall performance grately depends on your PC. However, I have **never** met anyone who I have not been able to help enough to run my modpack with minimal issues.
 
-Almost every launcher like CurseForge, GDlauncher, etc., come with a pre-bundled version of Java on top of slipping in their own “enhancements” to make gameplay “smoother” and “better”, when from my experience, it just impacts performance or causes extremely weird issues.
+Almost every launcher like CurseForge, GDlauncher, etc., come with a pre-bundled version of Java on top of some slipping in their own “enhancements” to make gameplay “smoother” and “better”, when from my experience, it just impacts performance or causes extremely weird issues.
 
 Ever since I began modding my personal game, I have never used the Twitch/CurseForge app. I don’t know why, but I just chose to use the default Minecraft directory, and still use to this day. I *do* use CurseForge when it comes to specific testing and other things that I don’t want to risk any of my files on or move them around. The difference between the 2 are a little sad.
 
