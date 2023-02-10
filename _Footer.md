@@ -1,1 +1,1 @@
-![baercraft-server-banner](https://i.imgur.com/tGUyIGc.png)
+![baercraft-server-banner](https://i.ibb.co/g3Kbj1L/baercraft-github-banner.png)
