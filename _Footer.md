@@ -1,1 +1,1 @@
-![baercraft-github-banner](https://user-images.githubusercontent.com/79492924/218116021-cfedb627-0ecf-4ba5-b5f9-a5cd554fe5b6.png)
+![baercraft-github-banner](https://user-images.githubusercontent.com/79492924/218116258-777f76fb-99a4-48de-a6d9-20bdcbeeb599.png)
