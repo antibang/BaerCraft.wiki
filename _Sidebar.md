@@ -10,6 +10,10 @@
 
 > [CurseForge & Performance](https://github.com/antibang/BaerCraft/wiki/CurseForge-&-Performance)
 
+## MultiMC
+
+> [How to Transfer BaerCraft into MultiMC](https://github.com/antibang/BaerCraft/wiki/How-to-use-BaerCraft-on-an-alternative-launcher-(MultiMC))
+
 ## Resources and Useful Things
 > [Useful Resources](https://github.com/antibang/BaerCraft/wiki/Resources-and-Useful-Things)
 
