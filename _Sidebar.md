@@ -2,13 +2,15 @@
 
 > [How to Construct & Information About the Brazier](https://github.com/antibang/BaerCraft/wiki/How-to-Construct-&-Information-About-the-Brazier)
 
-## Performance
+## Performance & Helpful Guides
 
 > [Recommended RAM](https://github.com/antibang/BaerCraft/wiki/Recommended-RAM)
 
 > [Better Performance Settings](https://github.com/antibang/BaerCraft/wiki/Better-Performance-Settings)
 
 > [CurseForge & Performance](https://github.com/antibang/BaerCraft/wiki/CurseForge-&-Performance)
+
+> [How to Edit JVM Flags for CurseForge & the Minecraft Launcher](https://github.com/antibang/BaerCraft/wiki/How-to-Edit-JVM-Flags-on-CurseForge-&-the-Minecraft-Launcher)
 
 ## MultiMC
 
