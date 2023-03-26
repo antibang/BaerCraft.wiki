@@ -1,11 +1,18 @@
-## On this page, I will teach you how you should migrate BaerCraft to another launcher.
+## On this page, I will teach you how you should migrate BaerCraft to another launcher. 
 
----
+### **It is VERY important you follow EVERY STEP of this guide or things are extremely likely to break or not work as intended.**
 
 I feel like the knowledge that the CurseForge application can affect your game's performance regardless of the modpack is growing. No need to worry though! You always have the option of choosing another launcher to play modpacks on, such as my favorite, [MultiMC](https://multimc.org/).
 
-**It is VERY important you follow EVERY STEP of this guide or things are extremely likely to break or not work as intended.**
+---
 
+### Small FAQ:
+
+***"How do I update BaerCraft when I switch to MultiMC?"-*** Well... it's quite simple. I suggest updating BaerCraft on the CurseForge application, then copying and pasting all of the below listed folders and files you need into your MultiMC BaerCraft profile you've created after following this guide!
+
+***"But what about my custom settings and waypoints?"-*** If you've changed any configs or whatever else, you can delete them from the updated BaerCraft profile on CF before transferring everything in order to avoid your settings from being overwritten. As for the waypoints + minimap/worldmap, that is as simple as transferring 2 folders named `XaeroWaypoints` and `XaeroWorldMap` to your new profile you've made on MultiMC! You will not lose any pre-existing waypoints or maps if you trasnfer these folders.
+
+---
 ---
 
 ### First Step:
