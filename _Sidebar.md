@@ -8,6 +8,8 @@
 
 > [Better Performance Settings (OptiFine)](https://github.com/antibang/BaerCraft/wiki/Better-Performance-Settings)
 
+> [Helpful JVM Arguments](https://github.com/antibang/BaerCraft/wiki/Helpful-JVM-Arguments)
+
 > [CurseForge & Performance](https://github.com/antibang/BaerCraft/wiki/CurseForge-&-Performance)
 
 > [How to Edit JVM Flags for CurseForge & the Minecraft Launcher](https://github.com/antibang/BaerCraft/wiki/How-to-Edit-JVM-Flags-on-CurseForge-&-the-Minecraft-Launcher)
