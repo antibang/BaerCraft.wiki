@@ -1,4 +1,9 @@
-## These settings should help your game run smoother if you're experiencing troubles with low FPS or lag. These should also help with people who are having some trouble just loading into the pack. If these do not help, either you do not have enough RAM allocated or your hardware is just not strong enough to run BaerCraft. *_see disclaimer at the bottom_
+These settings should help your game run smoother if you're experiencing troubles with low FPS or lag. These should also help with people who are having some trouble just loading into the pack. If these do not help, either you do not have enough RAM allocated or your hardware is just not strong enough to run BaerCraft.
+
+Sometimes more mods to improve performance is not better. If you wish to look into an alternative method to improve performance, [you can go here to learn about JVM flags that greatly improve BaerCraft's performance.](https://github.com/antibang/BaerCraft/wiki/Helpful-JVM-Arguments) Although, it is still recommended to use OptiFine along with the flags.
+
+---
+---
 
 BaerCraft does not take all that many resources to run (when comparing to other modpacks), but sometimes certain PCs will need a little extra love to get things running and playable.
 
@@ -21,6 +26,7 @@ The smooth FPS option from OptiFine can actually cause your frames to become wor
 
 The option smooth FPS option can be found here `Video Settings -> Performance... -> Smooth FPS`
 
+----
 
 ### Downloads:
 
@@ -28,17 +34,4 @@ This is the optimized Minecraft options file - [options.txt](https://github.com/
 
 This is OptiFine's options file. This is the most important - [optionsof.txt](https://github.com/antibang/BaerCraft/files/9100602/optionsof.txt)
 
-
-
-### JVM Arguments & Aikars Recommended Flags:
-
-I've heard that Java arguments affect servers the most, blah blah blah or whatever, *however* from my experience and research, it can benefit the client just as much as well. These are the most known JVM arguments for Minecraft, and I think this can help people run my modpack, *especially* if you're running BaerCraft on CurseForge or any other third-party launcher.
-
-`-XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:G1ReservePercent=20 -XX:+DisableExplicitGC -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1MixedGCLiveThresholdPercent=90 -XX:+AlwaysPreTouch -XX:+ParallelRefProcEnabled -XX:G1HeapRegionSize=8M -XX:+UseG1GC -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -Dusing.aikars.flags=true -Daikars.new.flags=true -XX:+PerfDisableSharedMem`
-
-This should not harm your PC/server, but just to be sure, you may need to tweak them to your server's or PC's need. Please monitor your PC's or server's resources just to be sure that it's not doing anything *funky.* Though, I can assure you that these are completely fine.
-
-**Here's a link explaining the arguments and a few other JVM related things -** https://aikar.co/mcflags.html
-
-
-###### *You are fully responsible for any wear and tear on your PC components (though, you would have to really mess something up for this to happen with only the Minecraft and OptiFine options files, so don't worry). These settings I included will not harm your PC, however please monitor your computer's processes, memory, GPU, and temperatures while you're testing any type of settings.
+---
