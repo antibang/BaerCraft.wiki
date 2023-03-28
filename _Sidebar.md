@@ -6,7 +6,7 @@
 
 > [Recommended RAM](https://github.com/antibang/BaerCraft/wiki/Recommended-RAM)
 
-> [Better Performance Settings (OptiFine)](https://github.com/antibang/BaerCraft/wiki/Better-Performance-Settings)
+> [Better Performance Settings (OptiFine)](https://github.com/antibang/BaerCraft/wiki/Better-Performance-Settings-(OptiFine))
 
 > [Helpful JVM Arguments](https://github.com/antibang/BaerCraft/wiki/Helpful-JVM-Arguments)
 
