@@ -1,4 +1,8 @@
+###### Disclaimer: please understand that I have only thoroughly tested these flags using BaerCraft. These should work with literally any modpack or MC version, but note that I am primarily only speaking for my modpack alone. The first flags mentioned are what I now use and have been recommending to many people, and so far, everyone has noticed a major improvement.
+
 If you're unsure how to edit JVM flags, [please refer to my page on how to this](https://github.com/antibang/BaerCraft/wiki/How-to-Edit-JVM-Flags-on-CurseForge-&-the-Minecraft-Launcher), both on CurseForge and the default Minecraft launcher (if you use MultiMC, I explain this [here](https://github.com/antibang/BaerCraft/wiki/How-to-Allocate-More-RAM-Per-Instance) instead). If you notice any issues, like crashing, it is most likely because something you altered or added was put in incorrectly. If you copy and paste these directly, these settings should help your game run smoother if you're experiencing troubles with low FPS or lag. These should also help with people who are having some trouble just loading into the pack. If these do not help, either you do not have enough RAM allocated or your hardware is just not strong enough to run BaerCraft. *_see disclaimer at the bottom_
+
+Want optimized video settings? [Refer to this page as well.](https://github.com/antibang/BaerCraft/wiki/Better-Performance-Settings)
 
 ---
 ---
