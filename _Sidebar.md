@@ -1,5 +1,7 @@
 ## BaerCraft Guide
 
+> [Stage FAQ](https://github.com/antibang/BaerCraft/wiki/Stage-FAQ)
+
 > [How to Construct & Information About the Brazier](https://github.com/antibang/BaerCraft/wiki/How-to-Construct-&-Information-About-the-Brazier)
 
 ## Performance & Helpful Guides
