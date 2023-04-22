@@ -34,10 +34,9 @@
 
 > [BaerCraft - Default Preset Description & Photos](https://github.com/antibang/BaerCraft/wiki/%5BPreset%5D-BaerCraft-Default-Description-&-Photos)
 
-## CurseForge
-> [BaerCraft](https://www.curseforge.com/minecraft/modpacks/baercraft)
+## BaerCraft Partners 'n Friends
 
-> [Co-Developer - Trash Panda Craft](https://www.curseforge.com/minecraft/modpacks/trash-panda-craft)
+> [Trash Panda Craft - by Subthy](https://www.curseforge.com/minecraft/modpacks/trash-panda-craft)
 
-## Discord
-> [Here!!](https://discord.gg/CKbbFyzrd9)
+## Social
+> [BaerCraft & Trash Panda Craft's Official Discord](https://discord.gg/CKbbFyzrd9)
