@@ -7,7 +7,7 @@
 
 #### Otherwise, I suggest:
 
-- Download [OptiFine](https://optifine.net/downloads).
+- Download [OptiFine](https://optifine.net/adloadx?f=OptiFine_1.16.5_HD_U_G8.jar).
 - Optimize your graphics settings (every PC is different and will run better/worse depending on your hardware).
 - Have 6GB-12GB of RAM allocated. Best to use 8GB-12GB depending on things like the amount/resolution of resourcepacks, if you're running shaders, and/or other graphics settings (and other hardware).
 
