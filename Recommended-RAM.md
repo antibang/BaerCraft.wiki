@@ -1,18 +1,27 @@
-# Recommended RAM specifications:
+## This is assuming you have AT LEAST a total of 8GB of RAM in your machine. If you do not, you may not be able to run BaerCraft.
 
-#### If you have LESS THAN 6GB of RAM to allocate:
-- Do not use shaders.
-- Use the lowest graphics settings.
-- Download OptiFine and properly optimize it for your PC.
+For all users, I highly suggest downloading [OptiFine HD U G8](https://optifine.net/adloadx?f=OptiFine_1.16.5_HD_U_G8.jar) and properly optimizing it for your PC. Here's some [pre-optimized video settings](https://github.com/antibang/BaerCraft/wiki/Better-Performance-Settings-(OptiFine)) for those who are having a hard time with optimizations.
 
-#### Otherwise, I suggest:
+---
+### For those who ONLY have 8GB of RAM in total on your machine, you should:
 
-- Download [OptiFine](https://optifine.net/adloadx?f=OptiFine_1.16.5_HD_U_G8.jar).
-- Optimize your graphics settings (every PC is different and will run better/worse depending on your hardware).
-- Have 6GB-12GB of RAM allocated. Best to use 8GB-12GB depending on things like the amount/resolution of resourcepacks, if you're running shaders, and/or other graphics settings (and other hardware).
+- Only allocate up to 6GB (6144MB) of RAM
+- Close most other applications in the background
+- Not use shaders
+- Use the lowest graphics settings
 
-### Important note:
+---
 
-I used to have Magnesium listed here, but instead of entirely removing this section of this page, I will remind players that BaerCraft is seemingly no longer compatible with Magnesium OR Rubidium.
+### For users with 16GB~ of RAM:
 
-Of course, feel free to *try* Magnesium or Rubidium, but they both cause just *constant* crashing and I am just tired of not being able to fix it. I've personally used OptiFine with my modpack since the beginning of its existence and have never experienced things like world corruption or extreme visual bugs/issues. This may not be the case for other modpacks! I am only speaking for mine!
+- Minimum: 7GB (7168MB)
+- Maximum: 9GB (9216MB)
+- Absolute maximum with shaders: 10GB (10240MB)
+
+---
+
+### For users with 24GB~ of RAM:
+
+- Minimum: 8GB (8192MB)
+- Maximum: 12GB (12288MB)
+- Absolute maximum with shaders: 14GB (14336MB)
