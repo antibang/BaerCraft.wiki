@@ -7,7 +7,7 @@ My first suggestion when logging in for the first time is reading the in-game Ba
 
 ### Otherwise, here are some links to other pages on the wiki that you might like:
 
-- [Recommended amount of RAM to allocate to BaerCraft](https://github.com/antibang/BaerCraft/wiki/Recommended-RAM)
+- [More specific info on amount of RAM to allocate to BaerCraft based on your PC](https://github.com/antibang/BaerCraft/wiki/Recommended-RAM)
 - [How to allocate more RAM to through CurseForge OR the default Minecraft launcher](https://github.com/antibang/BaerCraft/wiki/How-to-adjust-RAM-allocation-(3-methods))
 - [Pre-optimized OptiFine video settings for players struggling with performance](https://github.com/antibang/BaerCraft/wiki/Better-Performance-Settings-(OptiFine))
 - [Why I recommend OptiFine for BaerCraft and not Rubidium or Magnesium](https://github.com/antibang/BaerCraft/wiki/Magnesium-&-Rubidium-Incompatibility)
