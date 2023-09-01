@@ -1,12 +1,12 @@
 ## General Stage FAQ:
 
-### Will more items or blocks be staged?
+### "Will more items or blocks be staged?" -
 
 Yes! Stages are something I want to implement slowly and over time despite potentially affecting players in their existing worlds. The reason why is because I don’t want to go overboard with the stages, but I also don’t want too few making them seem pointless. Basically, I’m just trying to find the perfect balance for BaerCraft. The easiest and most efficient way as the developer to do this is by adding a few stages here and there in updates, then see how the stages affect players and adjust them accordingly if needed.
 
 ---
 
-### How much of BaerCraft will be staged?
+### "How much of BaerCraft will be staged?" -
 
 My goal is to implement enough stages so it helps guide the player in a general direction without being too strict, and eventually helping them towards the typical end-game goals of a modpack. 
 
