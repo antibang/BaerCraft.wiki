@@ -23,7 +23,6 @@
 > [How to Allocate More RAM Per-Instance](https://github.com/antibang/BaerCraft/wiki/How-to-Allocate-More-RAM-Per-Instance)
 
 ## Resources and Useful Things
-> [Useful Resources](https://github.com/antibang/BaerCraft/wiki/Resources-and-Useful-Things)
 
 > [Resource Packs Perfect for BaerCraft](https://github.com/antibang/BaerCraft/wiki/Resource-Packs-Perfect-for-BaerCraft)
 
