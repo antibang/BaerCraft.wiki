@@ -14,6 +14,8 @@
 
 > [How to Edit JVM Flags for CurseForge & the Minecraft Launcher](https://github.com/antibang/BaerCraft/wiki/How-to-Edit-JVM-Flags-on-CurseForge-&-the-Minecraft-Launcher)
 
+> [How to Apply Shaders to BaerCraft](https://github.com/antibang/BaerCraft/wiki/How-to-apply-shaders-to-BaerCraft)
+
 > [Magnesium & Rubidium Incompatibility](https://github.com/antibang/BaerCraft/wiki/Magnesium-&-Rubidium-Incompatibility)
 
 ## MultiMC
