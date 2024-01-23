@@ -1,4 +1,4 @@
-## General Stage FAQ:
+# General Stage FAQ:
 
 ### "Will more items or blocks be staged?" -
 
@@ -15,7 +15,7 @@ My goal is to implement enough stages so it helps guide the player in a general 
 ---
 ---
 
-## Help FAQ:
+# Help FAQ:
 
 ### "I completed all of the required criteria to unlock a stage. Why haven't I been granted the stage?" -
 
