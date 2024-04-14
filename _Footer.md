@@ -1,1 +1,1 @@
-![baercraft_branding](https://github.com/antibang/BaerCraft/assets/79492924/1c847684-a62b-4956-999f-0930d49728b1)
+![team_baercraft_branding](https://github.com/antibang/BaerCraft/assets/79492924/05884190-572e-492a-98a8-1f3a5627eea6)
